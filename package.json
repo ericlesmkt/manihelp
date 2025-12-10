@@ -19,7 +19,7 @@
     "autoprefixer": "^10.4.16",
     "date-fns": "^4.1.0",
     "lucide-react": "^0.303.0",
-    "next": "16.0.1",
+    "next": "16.0.7",
     "react": "^18",
     "react-datepicker": "^8.8.0",
     "react-dom": "^18",
